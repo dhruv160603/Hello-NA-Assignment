@@ -1,0 +1,36 @@
+#role{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+
+}
+#b1,#b2{
+    font-size: 40px;;
+}
+h1{
+    text-align: center;
+}
+#admin #addSinger{
+    font-size: 30px;
+}
+#admin #singer{
+    font-size: 30px;
+    margin-right: 30px;
+}
+
+#admin{
+    display: none;
+    font-size: 30px;
+}
+#admin #songBox{
+    font-size: 20px;
+}
+
+#user{
+    display: none;
+    font-size: 30px;
+}
+#user div, #user ol {
+    font-size: 20px;
+}
